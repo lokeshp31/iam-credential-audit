@@ -1,0 +1,13 @@
+# Python/venv
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Evidence and local temp
+docs/evidence/*.log
+docs/evidence/tmp-*
